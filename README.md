@@ -36,11 +36,11 @@ flowchart LR
 
 ## Getting started
 
-Use a compatible JDK and Maven (or the included wrapper).
+Use a compatible JDK and installed Maven. The checkout contains wrapper scripts but does not include the wrapper configuration, so use installed Maven.
 
 ```bash
-./mvnw test
-./mvnw spring-boot:run
+mvn test
+mvn spring-boot:run
 ```
 
 In another terminal:
